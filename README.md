@@ -98,4 +98,4 @@ Cisco IOS, EIGRP, ACL, GNS3, Python (socket, Matplotlib), MySQL / MariaDB, PHP, 
 
 ## Licence
 
-[MIT](LICENSE)
+Distribué sous licence [MIT](LICENSE).
